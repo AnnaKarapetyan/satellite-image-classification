@@ -24,6 +24,7 @@ only the last layer gave the best accuracy and was about 5 times faster.
 ## Data
 
 The dataset has 5,631 images in 4 folders:
+Kaggle "Satellite Image Classification" dataset.
 
 ```
 notebooks/data/
